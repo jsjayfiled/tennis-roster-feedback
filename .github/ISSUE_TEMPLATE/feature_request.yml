@@ -1,0 +1,57 @@
+name: Feature Request
+description: Suggest an improvement or new capability for tennis captains on roster.tennis.
+title: "[Feature] "
+labels:
+  - enhancement
+  - status:triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea that would make running your team easier? Tell us about the workflow problem you are running into.
+
+        **Privacy reminder:** This tracker is **public**. Please avoid posting private player phone numbers, personal email addresses, or sensitive team details.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Captain workflow problem
+      description: What part of managing your team, schedule, lineups, snacks, or results is frustrating or time-consuming right now?
+      placeholder: |
+        Example: When two players swap availability on Friday night, it takes several taps to check who hasn't brought snacks recently.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed improvement
+      description: How would you like Tennis Roster to handle this?
+      placeholder: |
+        Example: Show a quick indicator of each player's snack count when choosing a replacement on the match card.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the app
+      description: Which part of Tennis Roster would this improve?
+      options:
+        - Import (fixture / roster / CSV / PDF / image)
+        - Schedule & Lineups (rounds, availability, fill-ins, snacks)
+        - Results & Statistics (scores, washouts, ladders)
+        - Mobile & Layout (screen size, touch targets, dark mode)
+        - Account & Sharing (sign-in, cloud sync, public schedule link)
+        - Other
+    validations:
+      required: false
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Current workaround (optional)
+      description: How are you handling this today, if at all?
+      placeholder: "Example: Keeping a separate note in our team chat."
+    validations:
+      required: false

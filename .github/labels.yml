@@ -1,0 +1,50 @@
+# Public label taxonomy for tennis-roster-feedback.
+# Apply with the GitHub CLI snippet in LABELS.md or a standard label sync action.
+
+- name: status:triage
+  color: "d4c5f9"
+  description: Newly reported and waiting for review or reproduction.
+
+- name: status:planned
+  color: "0e8a16"
+  description: Accepted and queued for an upcoming release.
+
+- name: status:in-progress
+  color: "1d76db"
+  description: Actively being built, fixed, or verified.
+
+- name: status:shipped
+  color: "2ea44f"
+  description: Live on roster.tennis.
+
+- name: status:not-planned
+  color: "cfd3d7"
+  description: Reviewed and closed without implementation.
+
+- name: area:import
+  color: "fbca04"
+  description: Fixture, roster, CSV, PDF, or image import flows.
+
+- name: area:schedule
+  color: "5319e7"
+  description: Rounds, availability, lineups, fill-ins, and snacks.
+
+- name: area:results
+  color: "006b75"
+  description: Match scores, washouts, statistics, and ladders.
+
+- name: area:mobile
+  color: "f9d0c4"
+  description: Mobile layout, touch targets, responsive UI, and accessibility.
+
+- name: area:account
+  color: "c2e0c6"
+  description: Sign-in, workspaces, cloud sync, and public schedule sharing.
+
+- name: bug
+  color: "d73a4a"
+  description: Something is not working as expected.
+
+- name: enhancement
+  color: "a2eeef"
+  description: New feature or workflow improvement request.

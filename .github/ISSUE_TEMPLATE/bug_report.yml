@@ -1,0 +1,74 @@
+name: Bug Report
+description: Report something that is broken or behaving unexpectedly on roster.tennis.
+title: "[Bug] "
+labels:
+  - bug
+  - status:triage
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve **Tennis Roster**!
+
+        **Privacy reminder:** This issue tracker is **public**. Please do **not** include private player phone numbers, personal email addresses, home addresses, or unredacted roster files or screenshots. If your report requires private details, please use the in-app **Report a bug** option in Settings on [roster.tennis](https://roster.tennis) instead.
+
+  - type: textarea
+    id: what_happened
+    attributes:
+      label: What happened?
+      description: Describe what you were trying to do and what went wrong.
+      placeholder: |
+        Example: I opened Round 5 on my phone, tapped to swap a fill-in player, and the lineup reset after saving.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+      description: Briefly describe the behaviour you expected instead.
+      placeholder: "Example: The fill-in should stay assigned to Line 4 without affecting other rounds."
+    validations:
+      required: false
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the app
+      description: Which part of Tennis Roster does this affect?
+      options:
+        - Import (fixture / roster / CSV / PDF / image)
+        - Schedule & Lineups (rounds, availability, fill-ins, snacks)
+        - Results & Statistics (scores, washouts, ladders)
+        - Mobile & Layout (screen size, touch targets, dark mode)
+        - Account & Sharing (sign-in, cloud sync, public schedule link)
+        - Other
+    validations:
+      required: false
+
+  - type: input
+    id: device_browser
+    attributes:
+      label: Device and browser
+      description: What device and browser were you using?
+      placeholder: "Example: iPhone 15 / Safari, Pixel 8 / Chrome, or Windows / Edge"
+    validations:
+      required: false
+
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Optional screenshot or screen recording
+      description: Drag and drop an image here if helpful. Please blur or crop any private player details before uploading.
+      placeholder: Optional — paste or drop a redacted screenshot here.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: privacy_check
+    attributes:
+      label: Privacy check
+      description: Confirm before posting publicly.
+      options:
+        - label: I checked that this report and any attached images do not contain private player phone numbers, personal emails, or sensitive roster details.
+          required: true
